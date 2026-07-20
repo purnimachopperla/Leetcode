@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/purnimachopperla/Leetcode/tree/master/0189-rotate-array) |
 | [0414-third-maximum-number](https://github.com/purnimachopperla/Leetcode/tree/master/0414-third-maximum-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/purnimachopperla/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [3620-network-recovery-pathways](https://github.com/purnimachopperla/Leetcode/tree/master/3620-network-recovery-pathways) |
 ## Topological Sort
 |  |
