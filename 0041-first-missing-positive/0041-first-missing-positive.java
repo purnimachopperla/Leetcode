@@ -1,15 +1,19 @@
 class Solution {
     public int firstMissingPositive(int[] nums) {
-        int p=1;
-        int n=nums.length;
-        Arrays.sort(nums);
-        for(int i=0;i<n;i++)
+        HashSet<Integer>set=new HashSet<>();
+        for(int num:nums)
         {
-            if(nums[i]==p)
-            {
-                p++;
-            }
+            set.add(num);
         }
-        return p;
+        int miss=1;
+        for(int i=0;i<nums.length;i++)
+        {
+            if(!set.contains(miss))
+            {
+                return miss;
+            }
+            miss++;
+        }
+     return miss;   
     }
 }
