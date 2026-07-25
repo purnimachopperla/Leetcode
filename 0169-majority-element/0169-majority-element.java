@@ -1,21 +1,24 @@
 class Solution {
     public int majorityElement(int[] nums) {
-
-        HashMap<Integer,Integer> map = new HashMap<>();
-
-        for(int num : nums)
-        {
-            map.put(num, map.getOrDefault(num,0)+1);
-        }
-
-        for(int num : map.keySet())
-        {
-            if(map.get(num) > nums.length/2)
+       int candidate=nums[0];
+       int count=0;
+       int n=nums.length;
+       for(int i=0;i<n;i++)
+       {
+            if(count==0)
             {
-                return num;
+                candidate=nums[i];
+                count=1;
             }
-        }
-
-        return -1;
+            else if(candidate == nums[i])
+            {
+                count++;
+            }
+            else
+            {
+                count--;
+            }
+       } 
+       return candidate;
     }
 }
