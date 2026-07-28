@@ -11,21 +11,16 @@ class Solution {
                 for (int i = l; i <= r; i++) {
                     sum += nums[i];
                 }
-                maxi = Math.max(maxi, sum);
-
-                l++;
-                r++;
             } else {
                 if (r == n) break;
 
                 sum -= nums[l - 1];
                 sum += nums[r];
-
-                maxi = Math.max(maxi, sum);
+            }
+            maxi = Math.max(maxi, sum);
 
                 l++;
                 r++;
-            }
         }
 
         return (double) maxi / k;
