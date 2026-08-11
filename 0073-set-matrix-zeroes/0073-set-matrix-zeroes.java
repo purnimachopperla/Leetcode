@@ -1,70 +1,35 @@
 class Solution {
     public void setZeroes(int[][] matrix) {
-        int rows=matrix.length;
-        int cols=matrix[0].length;
-        boolean firstRowZero = false;
-        for(int j = 0; j < cols; j++)
+
+        int m = matrix.length;
+        int n = matrix[0].length;
+        
+
+        int[] rows = new int[m];
+        int[] cols = new int[n];
+        Arrays.fill(rows,0);
+        Arrays.fill(cols,0);
+        for(int i = 0; i < m; i++)
         {
-            if(matrix[0][j] == 0)
+            for(int j = 0; j < n; j++)
             {
-                firstRowZero = true;
-                break;
-            }
-        }
-        boolean firstcolZero = false;
-        for(int i = 0; i < rows; i++)
-        {
-            if(matrix[i][0] == 0)
-            {
-                firstcolZero = true;
-                break;
-            }
-        }
-        for(int i=0;i<rows;i++)
-        {
-            for(int j=0;j<cols;j++)
-            {
-                if(matrix[i][j]==0)
+                if(matrix[i][j] == 0)
                 {
-                    matrix[i][0]=0;
-                    matrix[0][j]=0;
+                    rows[i] = 1;
+                    cols[j] = 1;
                 }
             }
         }
-        for(int i = 1; i < rows; i++)
+
+        for(int i = 0; i < m; i++)
         {
-            if(matrix[i][0] == 0)
+            for(int j = 0; j < n; j++)
             {
-                for(int j = 0; j < cols; j++)
+                if(rows[i]==1 || cols[j]==1)
                 {
                     matrix[i][j] = 0;
                 }
             }
         }
-        for(int j = 1; j < cols; j++)
-        {
-            if(matrix[0][j] == 0)
-            {
-                for(int i=0;i<rows;i++)
-                {
-                    matrix[i][j]=0;
-                }
-            }
-        }
-        if(firstRowZero)
-        {
-            for(int j = 0; j < cols; j++)
-            {
-                matrix[0][j] = 0;
-            }
-        }
-        if(firstcolZero)
-        {
-            for(int i = 0; i < rows; i++)
-            {
-                matrix[i][0] = 0;
-            }
-        }
-        
     }
 }
