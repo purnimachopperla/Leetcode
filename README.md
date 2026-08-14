@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/purnimachopperla/Leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/purnimachopperla/Leetcode/tree/master/0056-merge-intervals) |
+| [0066-plus-one](https://github.com/purnimachopperla/Leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/purnimachopperla/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/purnimachopperla/Leetcode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/purnimachopperla/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/purnimachopperla/Leetcode/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/purnimachopperla/Leetcode/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/purnimachopperla/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/purnimachopperla/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/purnimachopperla/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/purnimachopperla/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
