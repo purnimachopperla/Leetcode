@@ -4,9 +4,16 @@ class Solution {
         {
             for(int j=0;j<matrix[0].length;j++)
             {
-                if(matrix[i][j]==target)
+                if(target>=matrix[i][0] && target<=matrix[i][matrix[0].length-1])
                 {
-                    return true;
+                    if(matrix[i][j]==target)
+                    {
+                        return true;
+                    }
+                }
+                else
+                {
+                    break;
                 }
             }
         }
