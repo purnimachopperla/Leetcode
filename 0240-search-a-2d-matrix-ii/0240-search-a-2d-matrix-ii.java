@@ -2,20 +2,27 @@ class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {
         for(int i=0;i<matrix.length;i++)
         {
-            for(int j=0;j<matrix[0].length;j++)
-            {
                 if(target>=matrix[i][0] && target<=matrix[i][matrix[0].length-1])
                 {
-                    if(matrix[i][j]==target)
+                    int left=0;
+                    int right=matrix[0].length-1;
+                    while(left<=right)
                     {
-                        return true;
+                        int mid = (left + right) / 2;
+                        if(matrix[i][mid]==target)
+                        {
+                            return true;
+                        }
+                        else if(matrix[i][mid]<target)
+                        {
+                            left=mid+1;
+                        }
+                        else
+                        {
+                            right=mid-1;
+                        }
                     }
                 }
-                else
-                {
-                    break;
-                }
-            }
         }
         return false;
     }
