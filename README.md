@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/purnimachopperla/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/purnimachopperla/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/purnimachopperla/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1550-three-consecutive-odds](https://github.com/purnimachopperla/Leetcode/tree/master/1550-three-consecutive-odds) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/purnimachopperla/Leetcode/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1572-matrix-diagonal-sum](https://github.com/purnimachopperla/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1652-defuse-the-bomb](https://github.com/purnimachopperla/Leetcode/tree/master/1652-defuse-the-bomb) |
