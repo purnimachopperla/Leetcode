@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/purnimachopperla/Leetcode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/purnimachopperla/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/purnimachopperla/Leetcode/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/purnimachopperla/Leetcode/tree/master/0763-partition-labels) |
 | [0904-fruit-into-baskets](https://github.com/purnimachopperla/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/purnimachopperla/Leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/purnimachopperla/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/purnimachopperla/Leetcode/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/purnimachopperla/Leetcode/tree/master/0409-longest-palindrome) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0763-partition-labels](https://github.com/purnimachopperla/Leetcode/tree/master/0763-partition-labels) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/purnimachopperla/Leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/purnimachopperla/Leetcode/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/purnimachopperla/Leetcode/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/purnimachopperla/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0567-permutation-in-string](https://github.com/purnimachopperla/Leetcode/tree/master/0567-permutation-in-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0763-partition-labels](https://github.com/purnimachopperla/Leetcode/tree/master/0763-partition-labels) |
 | [0917-reverse-only-letters](https://github.com/purnimachopperla/Leetcode/tree/master/0917-reverse-only-letters) |
 | [0977-squares-of-a-sorted-array](https://github.com/purnimachopperla/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -334,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/purnimachopperla/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/purnimachopperla/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/purnimachopperla/Leetcode/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/purnimachopperla/Leetcode/tree/master/0763-partition-labels) |
 | [0917-reverse-only-letters](https://github.com/purnimachopperla/Leetcode/tree/master/0917-reverse-only-letters) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/purnimachopperla/Leetcode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1208-get-equal-substrings-within-budget](https://github.com/purnimachopperla/Leetcode/tree/master/1208-get-equal-substrings-within-budget) |
