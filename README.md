@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/purnimachopperla/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0152-maximum-product-subarray) |
+| [0392-is-subsequence](https://github.com/purnimachopperla/Leetcode/tree/master/0392-is-subsequence) |
 | [0877-stone-game](https://github.com/purnimachopperla/Leetcode/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/purnimachopperla/Leetcode/tree/master/0940-distinct-subsequences-ii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/purnimachopperla/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/purnimachopperla/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/purnimachopperla/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/purnimachopperla/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/purnimachopperla/Leetcode/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/purnimachopperla/Leetcode/tree/master/0567-permutation-in-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/purnimachopperla/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0763-partition-labels](https://github.com/purnimachopperla/Leetcode/tree/master/0763-partition-labels) |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/purnimachopperla/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/purnimachopperla/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/purnimachopperla/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/purnimachopperla/Leetcode/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/purnimachopperla/Leetcode/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/purnimachopperla/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/purnimachopperla/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
