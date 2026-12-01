@@ -334,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/purnimachopperla/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/purnimachopperla/Leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2235-add-two-integers](https://github.com/purnimachopperla/Leetcode/tree/main/2235-add-two-integers/) | Easy |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/purnimachopperla/Leetcode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/purnimachopperla/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/purnimachopperla/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/purnimachopperla/Leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
