@@ -518,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/purnimachopperla/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [2236-root-equals-sum-of-children](https://github.com/purnimachopperla/Leetcode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -526,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/purnimachopperla/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [2236-root-equals-sum-of-children](https://github.com/purnimachopperla/Leetcode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
