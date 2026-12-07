@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2073-time-needed-to-buy-tickets](https://github.com/purnimachopperla/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2090-k-radius-subarray-averages](https://github.com/purnimachopperla/Leetcode/tree/master/2090-k-radius-subarray-averages) |
 | [2239-find-closest-number-to-zero](https://github.com/purnimachopperla/Leetcode/tree/main/2239-find-closest-number-to-zero/) | Easy |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/purnimachopperla/Leetcode/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/purnimachopperla/Leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/purnimachopperla/Leetcode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/purnimachopperla/Leetcode/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/purnimachopperla/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/purnimachopperla/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/purnimachopperla/Leetcode/tree/master/1991-find-the-middle-index-in-array) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/purnimachopperla/Leetcode/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/purnimachopperla/Leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/purnimachopperla/Leetcode/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Enumeration
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/purnimachopperla/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/purnimachopperla/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1898-maximum-number-of-removable-characters](https://github.com/purnimachopperla/Leetcode/tree/master/1898-maximum-number-of-removable-characters) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/purnimachopperla/Leetcode/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/purnimachopperla/Leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3620-network-recovery-pathways](https://github.com/purnimachopperla/Leetcode/tree/master/3620-network-recovery-pathways) |
 ## Breadth-First Search
@@ -470,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/purnimachopperla/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1652-defuse-the-bomb](https://github.com/purnimachopperla/Leetcode/tree/master/1652-defuse-the-bomb) |
 | [2090-k-radius-subarray-averages](https://github.com/purnimachopperla/Leetcode/tree/master/2090-k-radius-subarray-averages) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/purnimachopperla/Leetcode/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/purnimachopperla/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Game Theory
 | Problem Name | Difficulty |
