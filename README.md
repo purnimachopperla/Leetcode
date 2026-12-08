@@ -336,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/purnimachopperla/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/purnimachopperla/Leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/purnimachopperla/Leetcode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/purnimachopperla/Leetcode/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/purnimachopperla/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/purnimachopperla/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/purnimachopperla/Leetcode/tree/main/0231-power-of-two/) | Easy |
@@ -587,5 +588,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0050-powx-n](https://github.com/purnimachopperla/Leetcode/tree/main/0050-powx-n/) | Medium |
 | [0231-power-of-two](https://github.com/purnimachopperla/Leetcode/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
