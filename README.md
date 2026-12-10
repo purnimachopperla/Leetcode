@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2090-k-radius-subarray-averages](https://github.com/purnimachopperla/Leetcode/tree/master/2090-k-radius-subarray-averages) |
 | [2239-find-closest-number-to-zero](https://github.com/purnimachopperla/Leetcode/tree/main/2239-find-closest-number-to-zero/) | Easy |
 | [2256-minimum-average-difference](https://github.com/purnimachopperla/Leetcode/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/purnimachopperla/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/purnimachopperla/Leetcode/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/purnimachopperla/Leetcode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/purnimachopperla/Leetcode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/purnimachopperla/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/purnimachopperla/Leetcode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/purnimachopperla/Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/purnimachopperla/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2351-first-letter-to-appear-twice](https://github.com/purnimachopperla/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/purnimachopperla/Leetcode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/purnimachopperla/Leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/purnimachopperla/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/purnimachopperla/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2073-time-needed-to-buy-tickets](https://github.com/purnimachopperla/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [2295-replace-elements-in-an-array](https://github.com/purnimachopperla/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
