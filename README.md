@@ -621,4 +621,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/purnimachopperla/Leetcode/tree/main/0069-sqrtx/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0176-second-highest-salary](https://github.com/purnimachopperla/Leetcode/tree/main/0176-second-highest-salary/) | Medium |
 <!---LeetCode Topics End-->
