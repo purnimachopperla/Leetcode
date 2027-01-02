@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/purnimachopperla/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/purnimachopperla/Leetcode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/purnimachopperla/Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/purnimachopperla/Leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/purnimachopperla/Leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2351-first-letter-to-appear-twice](https://github.com/purnimachopperla/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/purnimachopperla/Leetcode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -443,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1446-consecutive-characters](https://github.com/purnimachopperla/Leetcode/tree/master/1446-consecutive-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/purnimachopperla/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1678-goal-parser-interpretation](https://github.com/purnimachopperla/Leetcode/tree/main/1678-goal-parser-interpretation/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/purnimachopperla/Leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1898-maximum-number-of-removable-characters](https://github.com/purnimachopperla/Leetcode/tree/master/1898-maximum-number-of-removable-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/purnimachopperla/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/purnimachopperla/Leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
