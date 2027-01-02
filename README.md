@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/purnimachopperla/Leetcode/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/purnimachopperla/Leetcode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/purnimachopperla/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Greedy
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/purnimachopperla/Leetcode/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/purnimachopperla/Leetcode/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/purnimachopperla/Leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/purnimachopperla/Leetcode/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/purnimachopperla/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/purnimachopperla/Leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sorting
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1898-maximum-number-of-removable-characters](https://github.com/purnimachopperla/Leetcode/tree/master/1898-maximum-number-of-removable-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/purnimachopperla/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/purnimachopperla/Leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/purnimachopperla/Leetcode/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/purnimachopperla/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/purnimachopperla/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/purnimachopperla/Leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
